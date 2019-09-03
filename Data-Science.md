@@ -12,3 +12,7 @@ Welcome to the Data-Science wiki!
 
 **Machine Learning** The study of computer algorithms to learn in order to improve automatically through experience. 
 
+**Database** The science and technology of collecting, storing, and managing data so users can retrieve, add, updated or remove such data. 
+
+
+
