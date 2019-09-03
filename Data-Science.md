@@ -7,3 +7,8 @@ Welcome to the Data-Science wiki!
 **Statistics** The science of collecting, classifying, summarizing, organizing, analyzing, and interpreting data.
 
 **Linear Algebra** The mathematics of matrices and vector spaces
+
+**AI** The study of computer algorithms dealing with the simulation of intelligent behaviors in order to perform those activities that are normally thought to require intelligence.
+
+**Machine Learning** The study of computer algorithms to learn in order to improve automatically through experience. 
+
