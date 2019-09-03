@@ -14,5 +14,17 @@ Welcome to the Data-Science wiki!
 
 **Database** The science and technology of collecting, storing, and managing data so users can retrieve, add, updated or remove such data. 
 
+Data is NOT machine learning, which involves computation and statistics, but not so much focused on answering real world questions. Mostly the focus on fancy algorithms.
+
+Ml Competitions, data science is not kaggle, goal is not optimizing it for a given data set
+
+statistics evolved more along the math and theoretical froneiter
+
+big data, you dont always need massive amount of data to answer the questions.
+
+
+### Data science in the real world
+
+
 
 
