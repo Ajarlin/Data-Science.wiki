@@ -25,6 +25,9 @@ big data, you dont always need massive amount of data to answer the questions.
 
 ### Data science in the real world
 
+**Interview Questions**
 
+1. How many minutes worth of videos the average publisher have?
+2. How many publishers have at least one user who watched their videos?
 
 
