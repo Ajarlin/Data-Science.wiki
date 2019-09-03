@@ -4,6 +4,6 @@ Welcome to the Data-Science wiki!
 
 **Def: Data science** is the application of computational and statistical techniques to address or gain insights into problems in the real world.
 
-**Statistics ** The science of collecting, classifying, summarizing, organizing, analyzing, and interpreting data.
+**Statistics** The science of collecting, classifying, summarizing, organizing, analyzing, and interpreting data.
 
-**Linear Algebra** The mathematics of amtrices and vector spaces
+**Linear Algebra** The mathematics of matrices and vector spaces
