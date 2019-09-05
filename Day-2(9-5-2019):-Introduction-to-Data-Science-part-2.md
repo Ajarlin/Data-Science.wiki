@@ -12,6 +12,14 @@
  * How will we collect more data
  * How do we organize the data for analysis?
 
-Understand the data
-Understand the world 
+## Understand the data
+### Exploratory Data Analysis and 
+ * 
+ *
+ *
 
+## Understand the world 
+### Predictions and inference
+ * 
+ *
+ *
