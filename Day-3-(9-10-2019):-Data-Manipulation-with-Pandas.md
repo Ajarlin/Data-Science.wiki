@@ -53,6 +53,15 @@
    pd.merge(left,right, on="netId") 
 ``` 
 
+# Indexing
+  * Column Selection: Extract a column/series or a series of columns/series. This is known as "indexing by columns"
+ 
+ **filter by fd["filter_name"]**
+```python
+   df1 = fd['midterm']
+   df2 = fd['midterm', 'Finals']
+```
+
 
 
 
