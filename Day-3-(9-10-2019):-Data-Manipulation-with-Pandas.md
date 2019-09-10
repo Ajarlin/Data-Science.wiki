@@ -21,11 +21,13 @@
     tmp
 
 ## [Create a Panda Series]
+```python
     import pandas as pd
     tmp = pd.Series([2,3,3,4])
     tmp
-
+```
 ## [Reading a CSV file to create a Data Frame]
+```python
     import pandas as pd
     import numpy as np
     import matplotlib as plt
@@ -33,7 +35,7 @@
     %matplotlib inline
     df=pd.read_csv("filename.csv")
     df.head()
-
+```python
 
 # Basic Operations
 
