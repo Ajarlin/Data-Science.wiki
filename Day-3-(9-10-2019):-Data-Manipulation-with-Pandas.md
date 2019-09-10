@@ -38,16 +38,16 @@
 # Basic Operations
 
 ## [appending Data Frames]
-   * Combine two dataframes
-    first = pd.DataFrame(np.random.randn(5,4))
-    second = pd.DataFrame(np.random.randn(5,4))
-    concat(first, second)
+ ``  * Combine two dataframes
+    ⋅⋅⋅first = pd.DataFrame(np.random.randn(5,4))
+    ⋅⋅⋅second = pd.DataFrame(np.random.randn(5,4))
+    ⋅⋅⋅concat(first, second) ``
 
 ## [Merging Data Frames]
-   * merge two data frames by a key
-   left = pd.DataFrame({'netId' : ['adg111', 'adg2', 'adg3'] 'midterm': [67, 89, 90]})
-   right = pd.DataFrame({'netId' : ['adg111', 'adg2', 'adg3'] 'midterm': [67, 89, 90]})
-   pd.merge(left,right, on="netId")
+ ``` * merge two data frames by a key
+   ⋅⋅⋅left = pd.DataFrame({'netId' : ['adg111', 'adg2', 'adg3'] 'midterm': [67, 89, 90]})
+   ⋅⋅⋅right = pd.DataFrame({'netId' : ['adg111', 'adg2', 'adg3'] 'midterm': [67, 89, 90]})
+   ⋅⋅⋅pd.merge(left,right, on="netId") ''' 
 
 
 
