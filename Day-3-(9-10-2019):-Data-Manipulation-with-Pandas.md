@@ -64,7 +64,11 @@
    df2 = fd['midterm', 'Finals']
 ```
 
-
+# Memory Optimization
+ * Larges Files : Under 100mb is typically fine
+ * Very Large files: multiple gigabytes can be a problem. Can use different tools like Apache Spark or read data "chunks" as a time
+  * How Panda manga memory: repsresents numerical values as NumPy ndarry.
+     
 
 
 
