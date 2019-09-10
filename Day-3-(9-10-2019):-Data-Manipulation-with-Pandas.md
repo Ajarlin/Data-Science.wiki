@@ -35,7 +35,7 @@
     %matplotlib inline
     df=pd.read_csv("filename.csv")
     df.head()
-```python
+```
 
 # Basic Operations
 
