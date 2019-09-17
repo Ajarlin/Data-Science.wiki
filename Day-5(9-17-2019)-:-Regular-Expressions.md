@@ -15,5 +15,6 @@ Rules:
 *  Id must have rutgers.edu
 
 RegEx: [a-z][2,4][0-9]{1,5}@.*.?rutgers.edu
+
 ? == 0 or 1, and try to match to the specific thing, this thing being the .
 * anything 0 or more
