@@ -35,13 +35,13 @@ RegEx: [a-z][2,4][0-9]{1,5}@.*.?rutgers.edu
 
 * **Interval**: Numerical data, Zero has no fixed meaning 
   
-  **Example**- Temperature, Kelvin
+  **Example**- Temperature, Fahrenheit 
    
    Operation : = ≠, ≺,	≻,  ≤,  ≥, +, -
 
-* **Interval**: Numerical data, Zero has no fixed meaning 
+* **Interval**: Numerical data, Zero has special meaning
   
-  **Example**- Temperature, Kelvin
+  **Example**- Temperature, Kelvin(absolute Zero)
    
    Operation : = ≠, ≺,	≻,  ≤,  ≥, +, -, ÷
 
