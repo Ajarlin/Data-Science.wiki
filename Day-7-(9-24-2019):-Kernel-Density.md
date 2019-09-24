@@ -4,3 +4,7 @@
 * Scope -- how (in)complete is the data
 * Temporality -- how is the data situated in time
 * Faithfulness -- how well does the data capture “reality”
+
+# Libraries:
+ Matplotlib
+
