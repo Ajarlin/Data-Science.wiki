@@ -29,3 +29,9 @@
   * 1D: bar chart, pie chart, histogram
   * 2D: scatter plot, line plot, box and whisker plot, heatmap
   * 3D+: Scatter matrix, bubble chart
+
+## Key Differentiation
+
+**Interval data.** We care more about differences
+
+**Ratio data.** We care more about ratios
